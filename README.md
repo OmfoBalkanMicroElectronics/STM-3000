@@ -1,6 +1,5 @@
-# 🎛️ STM32-Traktor Kontrol Paneli
-
-**STM32-Traktor Kontrol Paneli**, STM32 mikrodenetleyicisi tabanlı özel DJ kontrolcünüzü **Mixxx** DJ yazılımı ile çift yönlü **MIDI (`CC`)** ve **Seri Port (`115200` baud)** üzerinden haberleştiren masaüstü kontrol arayüzüdür. 
+# 🎛️ STM-3000
+**STM-3000**, STM32 mikrodenetleyicisi tabanlı özel DJ kontrolcünüzü **Mixxx** DJ yazılımı ile çift yönlü **MIDI (`CC`)** ve **Seri Port (`115200` baud)** üzerinden haberleştiren masaüstü kontrol arayüzüdür. 
 
 Fiziksel potansiyometre ve buton verilerini sanal MIDI sinyallerine dönüştürürken; Mixxx üzerinde o an çalan şarkı bilgisini, ses şiddeti (`VU`) geri beslemesini ve LCD uyku/ekran ayarlarını gerçek zamanlı olarak STM32 üzerindeki 20x4 karaktere sahip LCD ekrana aktarır.
 
@@ -8,7 +7,7 @@ Fiziksel potansiyometre ve buton verilerini sanal MIDI sinyallerine dönüştür
 
 ## ✨ Öne Çıkan Özellikler
 
-* **Çift Yönlü Sanal MIDI (`teVirtualMIDI`):** `STM32-Traktor` adıyla sanal bir MIDI portu oluşturur. Donanımdan gelen verileri `0xB0` (`Control Change`) mesajları olarak Mixxx'e gönderir ve Mixxx'ten gelen ses seviyesi geri bildirimlerini (`CC 99`) dinler.
+* **Çift Yönlü Sanal MIDI (`teVirtualMIDI`):** `STM-3000` adıyla sanal bir MIDI portu oluşturur. Donanımdan gelen verileri `0xB0` (`Control Change`) mesajları olarak Mixxx'e gönderir ve Mixxx'ten gelen ses seviyesi geri bildirimlerini (`CC 99`) dinler.
 * **Özelleştirilebilir Donanım Haritası:**
   * **3 Adet Potansiyometre (`PA0`, `PA1`, `PA2`):** Her bir pot için görev atama, 20x4 LCD'de görünecek 3 karakterlik kısa isim belirleme, hedef MIDI `CC` numarası (`1–98`), aktif/pasif durumu ve **Mixxx'e Tanıt** test butonu.
   * **2 Adet Buton (`PA3`, `PA4`):** Her bir buton için görev atama, hedef MIDI `CC` numarası (`1–98`), aktif/pasif durumu ve anlık bas-bırak sinyali üreten **Mixxx'e Tanıt** test butonu.
@@ -40,8 +39,8 @@ Fiziksel potansiyometre ve buton verilerini sanal MIDI sinyallerine dönüştür
 
 1. Depoyu bilgisayarınıza klonlayın veya dosyaları indirin:
    ```bash
-   git clone https://github.com/kullaniciadi/stm32-traktor-panel.git
-   cd stm32-traktor-panel
+   git clone https://github.com/https://github.com/OmfoBalkanMicroElectronics/STM-3000
+   cd STM-3000
    ```
 
 2. Gerekli Python seri haberleşme kütüphanesini yükleyin:
@@ -67,7 +66,7 @@ Fiziksel potansiyometre ve buton verilerini sanal MIDI sinyallerine dönüştür
 
 3. **Mixxx Eşleştirmesi Yapın:**
    * Mixxx uygulamasını açın ve **Tercihler (Preferences) → Kontroller (Controllers)** menüsüne gidin.
-   * Listeden **`STM32-Traktor`** cihazını seçin ve etkinleştirin.
+   * Listeden **`STM-3000`** cihazını seçin ve etkinleştirin.
    * Mixxx'in *MIDI Learning* (MIDI Öğrenme) sihirbazını açarak arayüzdeki **Mixxx'e Tanıt** butonlarıyla pot ve butonlarınızı kolayca eşleyin.
 
 4. **LCD ve Uyku Ayarlarını Özelleştirin:**
