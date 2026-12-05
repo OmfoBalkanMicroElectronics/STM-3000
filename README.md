@@ -39,7 +39,7 @@ Fiziksel potansiyometre ve buton verilerini sanal MIDI sinyallerine dönüştür
 
 1. Depoyu bilgisayarınıza klonlayın veya dosyaları indirin:
    ```bash
-   git clone https://github.com/https://github.com/OmfoBalkanMicroElectronics/STM-3000
+   git clone https://github.com/OmfoBalkanMicroElectronics/STM-3000
    cd STM-3000
    ```
 
