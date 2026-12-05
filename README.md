@@ -56,7 +56,7 @@ Fiziksel potansiyometre ve buton verilerini sanal MIDI sinyallerine dönüştür
 
 1. **Uygulamayı Başlatın:**
    ```bash
-   python main.py
+   python serialmidi.py
    ```
    *(Alt durum çubuğunda `Hazır | Sanal MIDI Portu Açık: STM32-Traktor` mesajını görmelisiniz.)*
 
