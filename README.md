@@ -45,7 +45,7 @@ Fiziksel potansiyometre ve buton verilerini sanal MIDI sinyallerine dönüştür
 
 2. Gerekli Python seri haberleşme kütüphanesini yükleyin:
    ```bash
-   pip install pyserial
+   pip install pyserial tkinter
    ```
 
 3. Kullandığınız Python mimarisine uygun **`teVirtualMIDI64.dll`** (64-bit Python için) veya **`teVirtualMIDI32.dll`** (32-bit Python için) dosyasını projenin ana dizinine (`.py` dosyasıyla aynı klasöre) yerleştirin.
